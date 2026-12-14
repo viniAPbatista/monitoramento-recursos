@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Monitor de Recursos
+Comment=Veja CPU, memória RAM, GPU, rede e processos de forma simples
+Exec=monitor-recursos
+Icon=monitor-recursos
+Terminal=false
+Categories=System;Monitor;

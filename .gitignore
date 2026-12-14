@@ -1,0 +1,10 @@
+# executável gerado pelo make
+/monitor-recursos
+*.o
+
+# arquivos de editores e do sistema
+*.swp
+*~
+.vscode/
+.idea/
+.DS_Store
